@@ -1,0 +1,286 @@
+
+/* ==============================
+   AUTH PAGE
+================================ */
+
+.auth-page {
+  position: fixed !important;
+  inset: 0 !important;
+  min-height: 100vh !important;
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 30px 20px !important;
+  overflow-y: auto;
+  background:
+    radial-gradient(circle at 15% 15%, #e8e4ff 0, transparent 32%),
+    radial-gradient(circle at 85% 85%, #e1edff 0, transparent 30%),
+    #f5f6fc !important;
+  color: #20243a !important;
+}
+
+/* ==============================
+   AUTH CARD
+================================ */
+
+.auth-page .auth-card {
+  position: relative;
+  width: 100% !important;
+  max-width: 440px !important;
+  margin: auto !important;
+  padding: 38px !important;
+  background: #ffffff !important;
+  border: 1px solid #eaebf4 !important;
+  border-radius: 24px !important;
+  box-shadow: 0 20px 60px rgba(45, 42, 90, 0.10) !important;
+}
+
+/* ==============================
+   BRAND
+================================ */
+
+.auth-brand {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-logo {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 16px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #6655e8, #8878f4);
+  color: #ffffff;
+  border-radius: 18px;
+  font-size: 26px;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(102, 85, 232, 0.22);
+}
+
+.auth-brand h1 {
+  font-family: "Manrope", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  color: #24243c;
+  letter-spacing: -0.8px;
+  margin: 0;
+}
+
+.auth-brand p {
+  color: #8b8da3;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* ==============================
+   LOGIN / REGISTER TABS
+================================ */
+
+.auth-tabs {
+  display: flex;
+  padding: 5px;
+  background: #f3f4fa;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  gap: 5px;
+}
+
+.auth-tabs button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #85879c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.auth-tabs button:hover {
+  color: #6655e8;
+}
+
+.auth-tabs button.active {
+  background: #ffffff;
+  color: #6655e8;
+  box-shadow: 0 2px 8px rgba(30, 30, 60, 0.07);
+}
+
+/* ==============================
+   TITLES
+================================ */
+
+.auth-page .auth-card > h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: 23px;
+  color: #25253e;
+  letter-spacing: -0.5px;
+  margin: 0 0 8px;
+}
+
+.auth-subtitle {
+  font-size: 13px;
+  color: #8b8da3;
+  margin-bottom: 26px;
+  line-height: 1.6;
+}
+
+/* ==============================
+   INPUT FIELDS
+================================ */
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 19px;
+}
+
+.auth-field label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #393951;
+}
+
+.auth-field input,
+.auth-field select {
+  width: 100%;
+  height: 49px;
+  padding: 0 14px;
+  background: #fbfbfe;
+  border: 1px solid #e4e6f0;
+  border-radius: 10px;
+  color: #303149;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.auth-field input::placeholder {
+  color: #a4a6b6;
+}
+
+.auth-field input:focus,
+.auth-field select:focus {
+  border-color: #7765ed;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(111, 91, 230, 0.12);
+}
+
+.auth-field select:disabled {
+  color: #a3a4b3;
+  cursor: not-allowed;
+}
+
+/* ==============================
+   SUBMIT BUTTON
+================================ */
+
+.auth-page .auth-submit {
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6655e8, #7868ec);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+}
+
+.auth-page .auth-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(102, 85, 232, 0.23);
+}
+
+.auth-page .auth-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ==============================
+   MESSAGES
+================================ */
+
+.auth-message {
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: #fff1f1;
+  color: #c24141;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.auth-footer {
+  text-align: center;
+  color: #8b8da3;
+  font-size: 12px;
+  margin: 22px 0 0;
+  line-height: 1.6;
+}
+
+/* ==============================
+   REGISTRATION SUCCESS
+================================ */
+
+.registration-success {
+  text-align: center;
+}
+
+.registration-success h2 {
+  font-family: "Manrope", sans-serif;
+  color: #292943;
+  font-size: 22px;
+}
+
+.registration-success p {
+  color: #82859b;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 14px 0;
+}
+
+/* ==============================
+   LOADING SCREEN
+================================ */
+
+.auth-loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f5f6fc;
+  color: #6655e8;
+  font-weight: 700;
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 500px) {
+  .auth-page {
+    padding: 18px 14px !important;
+  }
+
+  .auth-page .auth-card {
+    padding: 26px 22px !important;
+    border-radius: 19px !important;
+  }
+
+  .auth-brand h1 {
+    font-size: 22px;
+  }
+
+  .auth-page .auth-card > h2 {
+    font-size: 21px;
+  }
+}
