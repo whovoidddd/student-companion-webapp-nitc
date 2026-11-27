@@ -1,12 +1,38 @@
-# React + Vite
+# 🎓 Student Companion
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Student Companion is a web-based academic management platform that helps students and teachers manage academic activities in one place.
 
-Currently, two official plugins are available:
+## Features
+- **Attendance Tracker** – Track punch-in/punch-out with an 8-hour interval.
+- **My Marks** – View published assessment marks subject-wise.
+- **My Electives** – Select electives and track approval status.
+- **Assessment Announcements** – View upcoming assessments and details.
+- **General Announcements** – Stay updated with class notifications.
+- **Teacher Portal** – Manage assessments, students, marks, and announcements.
+- **Admin Portal** – Manage users, curriculum, and elective approvals.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- React.js + Vite
+- Python + FastAPI
+- Microsoft SQL Server
+- SQLAlchemy
+- JWT Authentication
 
-## Expanding the ESLint configuration
+## Running Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Backend**
+```bash
+python -m uvicorn main:app --reload
+```
+
+**Frontend**
+```bash
+npm install
+npm run dev
+```
+
+## Project Purpose
+To simplify academic management, improve communication, and provide students with a centralized platform for tracking their academic progress.
+
+---
+*Developed as an academic project.*
